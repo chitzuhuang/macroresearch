@@ -1,43 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T08:35:00+08:00",
-  "as_of": "2026-12-02 08:35",
-  "headline": "美股科技與晶片股夜盤延續強勢,費半大漲4.71%、台積電ADR勁揚3.5%至378.32美元,帶動台指期夜盤勁揚743點,為台股今日開盤在連四紅(12/1收41,540.04點、+1.02%)基礎上注入動能;惟美伊戰事推升油價、通膨壓力未解,聯準會12/9會議市場已近9成押注升息一碼而非降息,將成為下週牽動資金面的關鍵變數,留意台積電尾盤拉回與成交量能是否同步放大。",
+  "generated_at": "2026-12-03T08:30:00+08:00",
+  "as_of": "2026-12-03 08:30",
+  "headline": "美參議院銀行委員會今(3)日美東上午10時(台北時間深夜11時)將就AI晶片出口管制議題質詢輝達執行長黃仁勳,為左右近日晶片股氣氛的最大變數——輝達已因聽證不確定性連日走弱,12/2收151.72美元(-3%),而台股同日在聯準會12/9升息機率仍逾9成的壓力下結束連四紅、大跌288點收41,252.01點,盤中高低震盪達1,771點,僅台積電獨撐小漲收2,310元,今日盤前應留意輝達聽證前瞻表態與台積電撐盤力道能否延續。",
   "items": [
     {
-      "category": "總經",
-      "text": "美股12/1(二)收盤全面上漲,AI與晶片股領軍走升:道瓊漲111.60點(+0.22%)收50,935.33點、標普500漲59.47點(+0.81%)收7,404.20點、那斯達克漲320.84點(+1.31%)收24,800.05點、費城半導體指數(SOX)大漲444.48點(+4.71%)收9,883.19點,輝達漲2.7%、超微(AMD)漲8.4%、博通漲5.41%、美光漲5.96%。",
-      "source_name": "經濟日報",
-      "source_url": "https://money.udn.com/money/story/123398/9914463",
-      "date": "2026-12-01"
+      "category": "政策",
+      "text": "美國參議院銀行委員會訂於12/3(台北時間深夜)召開「Protecting America's AI Advantage: Oversight of U.S. Export Controls」聽證會,邀請輝達執行長黃仁勳就AI晶片對中國出口管制政策作證,為該委員會主席Tim Scott於11月邀請、黃仁勳首次公開赴國會作證,市場解讀其表態將牽動輝達在中國市場布局與美國出口管制走向。",
+      "source_name": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+      "source_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "date": "2026-12-03"
     },
     {
       "category": "企業",
-      "text": "台積電ADR於12/1美股夜盤勁揚3.5%至378.32美元(約當台幣2,490.37元,較台北股價溢價9.23%),帶動日月光、聯電同步大漲,台指期夜盤同步勁揚743點,為台股今日開盤的重要領先指標。",
-      "source_name": "經濟日報",
-      "source_url": "https://money.udn.com/money/story/123398/9914483",
-      "date": "2026-12-01"
+      "text": "輝達股價12/2收151.72美元、重挫約3%,市場解讀主因是投資人擔憂次日(12/3)黃仁勳赴參院作證恐出現不利AI晶片出口管制的表態;博通同日股價小跌0.44%收340.36美元,市場聚焦其12/9將公布的第四財季財報。",
+      "source_name": "GV Wire (Reuters稿)",
+      "source_url": "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/",
+      "date": "2026-12-02"
     },
     {
       "category": "總經",
-      "text": "台股12/1(二)收漲420.49點(+1.02%)收41,540.04點,連四紅,盤中一度大漲1,171.65點衝至42,291點,尾盤因台積電遭獲利調節拉回收平盤2,280元(盤中高點2,335元)而漲幅收斂;三大法人合計買超約257.31億元,PCB與光通訊族群領漲。",
-      "source_name": "經濟日報",
-      "source_url": "https://money.udn.com/money/story/5607/9913040",
-      "date": "2026-12-01"
+      "text": "美股12/2(三)收盤表現分歧:道瓊上漲0.63%,那斯達克因輝達領跌下跌0.45%,標普500指數約收7,402點;健康照護類股走強,安進因大摩升評上漲約3.4%。",
+      "source_name": "The Blade (Toledo Blade)",
+      "source_url": "https://www.toledoblade.com/business/stock-market/2026/12/02/wall-street-rises-nvidia-drop-stock-market-check/stories/20261202135",
+      "date": "2026-12-02"
     },
     {
-      "category": "政策",
-      "text": "聯準會12月8至9日FOMC會議將於下週登場,市場(CME FedWatch)目前押注升息一碼至4.00%至4.25%的機率約85%至91%,理事Waller表示除非核心CPI降溫否則將支持至少升息一碼,若核心CPI月增達0.3%以上甚至不排除升息兩碼;財政部長貝森特則反對在能源供給衝擊期間升息。",
-      "source_name": "Reuters (kfgo.com)",
-      "source_url": "https://kfgo.com/2026/11/10/feds-waller-plans-to-support-at-least-a-quarter-point-rate-hike-in-december/",
-      "date": "2026-11-10"
+      "category": "總經",
+      "text": "台股12/2(三)開高走低,終場下跌288.03點(-0.69%)收41,252.01點,結束連四紅;盤中早盤最高衝上42,655.36點,尾盤翻黑最低探40,884.15點,高低震盪達1,771.21點,電子類股跌0.53%、金融類股跌0.7%、櫃買指數跌2.06%,成交值新台幣9,919.32億元。",
+      "source_name": "經濟日報 (money.udn.com)",
+      "source_url": "https://money.udn.com/money/story/5607/9915566",
+      "date": "2026-12-02"
     },
     {
-      "category": "政策",
-      "text": "美國財政部警告聯準會不應在美伊戰事引發的「能源衝擊」期間升息,美伊戰事已持續逾7個月,荷莫茲海峽運輸受阻推升國際油價、加劇通膨壓力,為12月FOMC會議決策增添不確定性,牽動全球股市與台股資金面氣氛。",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/11/13/us-treasury-warns-against-rate-hikes-during-us-iran-war-energy-shock",
-      "date": "2026-11-13"
+      "category": "企業",
+      "text": "台股12/2走弱之際台積電獨撐大盤,終場仍上漲30元收2,310元;三大法人合計轉賣超10.61億元,外資調節記憶體與成熟製程晶圓代工類股,但反手買進台積電。",
+      "source_name": "鉅亨網",
+      "source_url": "https://news.cnyes.com/news/id/6678321",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "企業",
+      "text": "TrendForce引述工商時報報導,台積電傳評估再度調漲CoWoS先進封裝報價,幅度約10%至20%,並可能跳過與設備商的價格重新談判,以應對AI晶片需求持續攀升;另有消息指台積電規劃自2027年1月起調漲晶圓代工報價3%至6%,其中2奈米與3奈米先進製程漲幅最大。",
+      "source_name": "TrendForce",
+      "source_url": "https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge",
+      "date": "2026-10-27"
+    },
+    {
+      "category": "企業",
+      "text": "美國記憶體與網通晶片廠Marvell 12/2公布財報,營收創歷史新高並上修財測展望,股價應聲走揚,為同日輝達重挫、晶片股氣氛轉弱中少數的正面個股訊號。",
+      "source_name": "The Motley Fool",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/",
+      "date": "2026-12-02"
     }
   ]
 }
