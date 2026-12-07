@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T08:30:00+08:00",
-  "as_of": "2026-12-04 08:30",
-  "headline": "輝達執行長黃仁勳12/3(台北時間深夜11時)參院作證首度承認晶片遭轉運至中國,參院銀行委員會宣布擴大調查、考慮傳喚輝達董事會,但因作證在台股收盤後才登場,加上當晚那斯達克仍收漲0.3%、輝達僅小跌0.8%,顯示市場衝擊尚屬有限——台股12/3已先在台積電撐盤下大漲791點(+1.92%)收42,043.09點,今日盤前應留意晶片股地緣政治風險是否延燒至台股盤面,並緊盯晚間21:30公布的美國11月非農就業數據與下週12/8-9 FOMC利率決議兩大變數,同時TrendForce估第4季DRAM合約價季增10%~20%,記憶體供應鏈漲價題材持續發酵。",
+  "generated_at": "2026-12-07T08:36:00+08:00",
+  "as_of": "2026-12-07 08:30",
+  "headline": "輝達(NVIDIA)12/4美股盤後公告因財務報導內部控制出現「重大缺失」,董事會自11/8起調查執行長黃仁勳與新加坡Megaspeed International前高層的關係及揭露不實,公司並表示將重新評估在台灣部分受管制產品出貨是否符合美國出口法規,10-Q季報因此延至12/9申報,消息衝擊費城半導體指數暴跌6.40%、輝達重挫7.81%、台積電ADR跌4.69%,那斯達克收跌2.37%,拖累台股12/4終場也重挫1,079.63點(-2.57%)收40,963.46點;同一天公布的美國11月非農就業意外減少6,000人、失業率卻降至4.0%,但市場對聯準會12/8-9 FOMC會議(台北時間12/10凌晨公布決議)升息25基點的機率仍維持9成以上,就業降溫與抗通膹升息並存的「類滯脹」訊號,加上輝達治理風暴延燒,今日台股開盤須高度留意台積電ADR走弱是否牽動權值股與台灣AI供應鏈訂單能見度。",
   "items": [
     {
-      "category": "政策",
-      "text": "輝達執行長黃仁勳12/3於美國參議院銀行委員會聽證會上首度承認,公司部分AI晶片確實被轉運至中國,一改先前否認立場;委員會主席Tim Scott與多位跨黨派議員質詢強硬,並宣布將擴大調查輝達出口管制執行狀況,考慮傳喚輝達董事會作證。",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-      "date": "2026-12-03"
-    },
-    {
       "category": "企業",
-      "text": "儘管黃仁勳聽證會備受矚目,輝達股價12/3僅收跌約0.8%,帶動道瓊終止連續上漲走勢,但那斯達克指數受其他科技股撐盤收漲0.3%、標普500近乎持平,顯示市場對此事件的實際賣壓低於會前擔憂。",
-      "source_name": "Futu News(綜合外電)",
-      "source_url": "https://news.futunn.com/en/post/1006425347/update-nvidia-shares-fall-after-ceo-testimony-ending-the-dow",
-      "date": "2026-12-03"
-    },
-    {
-      "category": "總經",
-      "text": "台股12/3因聽證會於台北時間深夜才登場、交易時段未受影響,終場在台積電等權值股撐盤下大漲791.08點(+1.92%)收42,043.09點,成功收復前一日(12/2)跌288點的失土,櫃買指數同步大漲4.5%。",
-      "source_name": "台灣證券交易所(TWSE)",
-      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX",
-      "date": "2026-12-03"
-    },
-    {
-      "category": "政策",
-      "text": "美國聯準會12月例會訂於12/8至12/9召開,利率決議將於台北時間12/10凌晨公布,為繼黃仁勳聽證效應後,近期牽動全球股市與台股資金動向的下一個重要變數。",
-      "source_name": "Federal Reserve",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "date": "2026-12-09"
-    },
-    {
-      "category": "總經",
-      "text": "美國勞工統計局(BLS)將於台北時間今(12/4)晚間21:30公布11月非農就業報告,為市場研判聯準會12/9利率決議方向的重要前哨指標,公布時間已在台股收盤之後,但可能牽動今晚美股及明日台股開盤情緒。",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "text": "輝達12/4(美東時間)向SEC提交延遲申報通知,稱其財務報導內部控制存在「重大缺失」,原因是董事會調查執行長黃仁勳與新加坡Megaspeed International前高層的關係及公司揭露是否不實,並表示將重新評估在台灣部分受管制產品出貨是否符合美國出口法規,10-Q季報預計延至12/9申報。",
+      "source_name": "Axios",
+      "source_url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
       "date": "2026-12-04"
     },
     {
       "category": "企業",
-      "text": "TrendForce報告指出,受北美雲端業者追加訂單及HBM供不應求推動,第3季DRAM產業營收季增24.5%;並預估第4季一般型DRAM合約價將再季增10%至20%(含HBM),記憶體漲價題材持續牽動台廠供應鏈股價表現。",
-      "source_name": "TrendForce(引自科技新報)",
-      "source_url": "https://finance.technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/",
-      "date": "2026-12-01"
+      "text": "受輝達財報延遲申報與治理疑慮衝擊,美股12/4(週五)重挫:費城半導體指數暴跌6.40%收9,362.48點,輝達收跌7.81%至138.81美元,台積電ADR跌4.69%,那斯達克跌2.37%收24,186.78點,標普500跌1.47%,道瓊跌0.77%。",
+      "source_name": "自由時報(綜合外電)",
+      "source_url": "https://ec.ltn.com.tw/article/breakingnews/5663559",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "政策",
+      "text": "據報導引述華爾街日報,美國證券交易委員會(SEC)已就輝達相關揭露是否誤導投資人展開了解,確切調查範圍目前尚未明朗,為輝達治理風暴再添一層監理壓力,此消息屬未完全驗證的媒體報導,後續發展仍待官方證實。",
+      "source_name": "stockanalysis.com",
+      "source_url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "總經",
+      "text": "美國勞工統計局公布11月非農就業報告,非農就業意外減少6,000人(市場原預期增加約90,000人),9月與10月數據合計下修78,000人,失業率從4.1%降至4.0%,平均時薪年增率放緩至3.0%,為2021年5月以來最低。",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "政策",
+      "text": "儘管11月就業數據轉弱,市場對聯準會12/8-9 FOMC會議(決議將於台北時間12/10凌晨公布)升息25基點的機率仍維持在9成以上,顯示今年聯準會貨幣政策已由降息轉向對抗再度升溫的通膹,就業降溫與升息預期並存成為本週美股及台股的關鍵變數。",
+      "source_name": "American Banker",
+      "source_url": "https://www.americanbanker.com/news/despite-weak-jobs-report-fed-remains-on-track-for-rate-hike",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "總經",
+      "text": "台股12/4(上週五)終場大跌1,079.63點(-2.57%)收40,963.46點,失守41,000點大關,櫃買指數同步跌2.16%,主因市場傳出OpenAI營收不如預期,加深AI資本支出能否持續支撐算力需求的疑慮,為本週開盤前台股承受的另一重壓力來源。",
+      "source_name": "台灣證券交易所(TWSE)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX",
+      "date": "2026-12-04"
     }
   ]
 }
