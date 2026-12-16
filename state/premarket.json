@@ -1,43 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T08:55:00+08:00",
-  "as_of": "2026-12-15 08:55",
-  "headline": "美股標普500週一(12/14,美東時間當日)收6,984.58點、重挫1.15%,較10/6歷史高點回落10.7%,為11/20以來首度收在修正區(correction)以下,道瓊摔494點(-1%)、那指跌279點(-1.2%),輝達(-3.07%)、摩根大通(-2.91%)領跌銀行與晶片股,12/9甫以25基點升至4.00-4.25%區間的鷹派聯準會立場疊加景氣衰退疑慮,蓋過早盤AI股反彈樂觀;受此拖累,今日台北時間清晨日經(-0.81%)、韓股Kospi(-1.35%)同步開低,市場並緊盯稍後公布的美國11月PPI數據。對比之下,台股昨日(週一台北盤)逆勢收漲0.58%重返3.7萬點、收37,028.17點,但盤中逾千點漲幅遭回吐近八成,顯示多頭信心仍脆弱;三星、SK海力士同步傳出第4季DRAM/HBM報價調漲近2成、2027年HBM產能已全數售罄,AI記憶體成本墊高的供應鏈效應仍待觀察,今日開盤須留意台積電、聯發科等權值股能否頂住隔夜美股重摔修正的賣壓。",
+  "generated_at": "2026-12-16T08:34:00+08:00",
+  "as_of": "2026-12-16 08:34",
+  "headline": "美國11月PPI週二(12/15,美東時間當日)公布:躉售物價指數月增率意外轉負(-0.1%),但核心PPI(排除食品及能源)月增0.4%、高於市場預期的0.2%,顯示通膨黏性未退,激勵市場將1月升息機率一舉推升至76%;標普500收6,893.46點、再跌1.30%,較週一修正區收盤進一步探底,道瓊重挫逾1.6%(收47,713.51點)、抹去2026年以來全部漲幅,那斯達克跌0.87%收23,106.43點,聯準會理事威廉斯(John Williams)稱2027年可能需要「進一步緊縮」,JP摩根、Jefferies同步調降2027年標普500目標價中位數至8,550點(原8,700點);受此拖累,今日台股開盤前市場情緒料將延續謹慎格局,留意台積電、聯發科等權值股能否抵禦美股鷹派升息預期捲土重來的賣壓,惟截至發稿目前尚無亞股(日經、Kospi)及台指期夜盤同步數據可供參考。",
   "items": [
     {
       "category": "總經",
-      "text": "台北時間今日清晨亞股開盤走弱:日經225下跌0.81%、南韓Kospi下跌1.35%、Kosdaq下跌0.33%,市場聚焦AI基礎建設融資疑慮升溫與聯準會升息預期升高;同時美股期貨小漲(道瓊期貨+0.2%、標普期貨+0.4%),投資人等候稍後公布的美國11月PPI(生產者物價指數)數據。",
-      "source_name": "CNBC現場更新",
-      "source_url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "text": "美國勞工統計局公布11月PPI:最終需求躉售物價指數月減0.1%(主因汽油價格大跌15.6%),年增率降至5.7%(10月終值下修為6.3%);但核心PPI(排除食品及能源)月增0.4%,高於市場預期的0.2%,中間服務價格月增1.0%、年增7.5%,顯示通膨黏性仍在。",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
       "date": "2026-12-15"
     },
     {
       "category": "總經",
-      "text": "美股週一(12/14,美東時間當日)早盤AI股反彈一度走高,但終場翻黑:標普500收6,984.58點、跌1.15%,為自11/20以來首度收在較10/6歷史高點回落逾10%的修正區;道瓊收48,499.55點、跌494.33點(-1%);那斯達克收23,308.75點、跌279.21點(-1.2%);輝達跌3.07%、摩根大通跌2.91%領跌銀行與晶片股,鷹派聯準會立場與景氣衰退疑慮主導賣壓。",
-      "source_name": "美聯社(AP)綜合報導/西雅圖時報",
-      "source_url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-monday-12-14-2026/",
-      "date": "2026-12-14"
-    },
-    {
-      "category": "總經",
-      "text": "台股週一(12/14,台北盤)開高走低,終場收37,028.17點、上漲213.78點(+0.58%)重返3.7萬點,但盤中一度衝高至37,811.58點、逾千點漲幅遭回吐近八成;櫃買指數收286.98點、跌1.28%;成交金額約新台幣6,154億元,三大法人合計買超約219.96億元,以外資及陸資買盤為主,個股仍呈上漲636家、下跌1,170家的多空分歧格局。",
-      "source_name": "Pocket財經網",
-      "source_url": "https://www.pocket.tw/school/articles/article-mxmx8afj/",
-      "date": "2026-12-14"
+      "text": "美股週二(12/15,美東時間當日)在核心PPI優於預期升溫的鷹派升息疑慮下收黑:道瓊收47,713.51點、重挫約1.6%(抹去2026年以來全部漲幅),標普500收6,893.46點、跌1.30%,那斯達克收23,106.43點、跌0.87%,連兩日收在修正區以下。",
+      "source_name": "Stock Market Watch (Market Digest)",
+      "source_url": "https://stockmarketwatch.com/digest/2026-12-15",
+      "date": "2026-12-15"
     },
     {
       "category": "政策",
-      "text": "美國聯準會12/9(FOMC 12月例會)無異議決議升息1碼至4.00%-4.25%區間,聲明稱此舉「有助於通膨及時回到2%目標」;最新利率點陣圖顯示官員預期2027年將再升息2碼,凸顯主席沃許(Kevin Warsh)領導下的聯準會鷹派立場未受川普要求降息的壓力動搖,為近期美股重新轉弱的主要總經背景。",
-      "source_name": "聯邦準備理事會(Federal Reserve)",
-      "source_url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "date": "2026-12-09"
+      "text": "聯準會理事威廉斯(John Williams)表示2027年可能仍需「進一步緊縮」貨幣政策,市場解讀後將1月27日FOMC會議升息1碼的機率一舉推升至約76%,為鷹派升息預期升溫的主要官員發言來源。",
+      "source_name": "The Motley Fool",
+      "source_url": "https://www.fool.com/investing/2026/12/15/fed-chair-kevin-warsh-just-gave-wall-street-6-word-clue-on-future-of-interest-rates/",
+      "date": "2026-12-15"
     },
     {
-      "category": "企業",
-      "text": "南韓記憶體雙雄三星電子、SK海力士據報將2026年第4季DRAM報價較上季調漲約2成,HBM(高頻寬記憶體)與伺服器用DRAM漲幅居前;另有韓媒報導指出兩家廠商2027年的HBM產能已被客戶全數預訂一空,顯示AI伺服器對先進記憶體的需求持續吃緊,後續記憶體成本上升對AI伺服器供應鏈(含台灣相關代工、載板廠)的傳導效應值得留意。",
-      "source_name": "TrendForce",
-      "source_url": "https://trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains",
-      "date": "2026-12-08"
+      "category": "政策",
+      "text": "聯準會主席沃許(Kevin Warsh)於會後談話強調「政策成效的真正檢驗不只在於華爾街是否買單,而在於是否真正惠及中產階級(Main Street)」,市場解讀此番言論意味聯準會不會因股市走弱而鬆手升息立場。",
+      "source_name": "24/7 Wall St.",
+      "source_url": "https://247wallst.com/investing/2026/12/15/kevin-warshs-interest-rate-hikes-just-pushed-wall-streets-most-famous-recession-indicator-to-a-2-year-extreme/",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "總經",
+      "text": "摩根大通(JPMorgan)與Jefferies同步調降2027年標普500指數目標價,市場中位數估值由8,700點下修至8,550點,反映華爾街對鷹派聯準會立場下評價倍數收斂的疑慮升高。",
+      "source_name": "Stock Market Watch (Market Digest)",
+      "source_url": "https://stockmarketwatch.com/digest/2026-12-15",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "總經",
+      "text": "美債2年期與10年期公債殖利率利差於週一(12/14)縮窄至僅10.1個基點,創2024年12月以來最小利差,殖利率曲線趨平走勢被視為市場對經濟成長放緩疑慮升溫的訊號之一。",
+      "source_name": "24/7 Wall St.",
+      "source_url": "https://247wallst.com/investing/2026/12/15/kevin-warshs-interest-rate-hikes-just-pushed-wall-streets-most-famous-recession-indicator-to-a-2-year-extreme/",
+      "date": "2026-12-14"
     }
   ]
 }
