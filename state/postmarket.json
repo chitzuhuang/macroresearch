@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T11:18:41+08:00",
+  "generated_at": "2026-12-17T02:30:52+08:00",
   "input_mode": "official_latest",
-  "as_of_date": "2026-12-15",
+  "as_of_date": "2026-12-16",
   "sources": [
     {
       "name": "TWSE daily trading data (openapi mirror)",
@@ -38,202 +38,196 @@
     }
   ],
   "quality": {
-    "date_consistent": true,
+    "date_consistent": false,
     "market_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "warnings": [
+      "Market source dates differ; do not aggregate cross-market statistics.",
       "TWSE's same-day site had no data yet for this run, so the openapi mirror was used for breadth/turnover instead; it can lag a full session behind."
     ]
   },
   "errors": [],
   "indices": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "name": "發行量加權股價指數",
-      "close": 36102.06,
-      "change": -926.11,
-      "change_pct": -2.5011,
-      "volume_shares": 9531846684,
-      "value_twd": 628025862366
+      "close": 36866.52,
+      "change": 764.46,
+      "change_pct": 2.1175,
+      "volume_shares": 14726584662,
+      "value_twd": 895544782252
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "name": "櫃買指數",
-      "close": 280.77,
-      "change": -6.21,
-      "change_pct": -2.1639
-    },
-    {
-      "date": "2026-12-15",
-      "name": "臺股期貨（大台指期，近月）",
-      "close": 35967.0,
-      "change": -1137.0,
-      "change_pct": -3.06,
-      "volume": 97778
+      "close": 290.92,
+      "change": 10.15,
+      "change_pct": 3.6151
     }
   ],
   "markets": {
     "TPEX": {
-      "data_date": "2026-12-15",
-      "all_instruments": 1024,
+      "data_date": "2026-12-16",
+      "all_instruments": 1023,
       "common_stocks": 898,
-      "advancers": 207,
-      "decliners": 601,
-      "unchanged": 60,
-      "missing_change": 30,
-      "total_volume_shares": 731173000,
-      "total_value_twd": 122128931710,
+      "advancers": 568,
+      "decliners": 241,
+      "unchanged": 65,
+      "missing_change": 24,
+      "total_volume_shares": 980329000,
+      "total_value_twd": 161998870820,
       "top_turnover": [
         {
           "market": "TPEX",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "code": "3105",
           "name": "穩懋",
-          "open": 494.5,
-          "high": 521.0,
-          "low": 472.0,
-          "close": 501.0,
-          "change": -5.0,
-          "change_pct": -0.9881,
-          "volume_shares": 38348000,
-          "value_twd": 19217607500,
-          "transactions": 29166
+          "open": 492.5,
+          "high": 550.0,
+          "low": 451.5,
+          "close": 532.0,
+          "change": 31.0,
+          "change_pct": 6.1876,
+          "volume_shares": 46376000,
+          "value_twd": 23056334000,
+          "transactions": 35486
         },
         {
           "market": "TPEX",
-          "date": "2026-12-15",
-          "code": "6274",
-          "name": "台燿",
-          "open": 555.0,
-          "high": 580.0,
-          "low": 530.0,
-          "close": 553.0,
-          "change": -12.0,
-          "change_pct": -2.1239,
-          "volume_shares": 13222000,
-          "value_twd": 7339356000,
-          "transactions": 10363
-        },
-        {
-          "market": "TPEX",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "code": "3081",
           "name": "聯亞",
-          "open": 1395.0,
-          "high": 1440.0,
-          "low": 1280.0,
-          "close": 1365.0,
-          "change": -55.0,
-          "change_pct": -3.8732,
-          "volume_shares": 4167000,
-          "value_twd": 5631625000,
-          "transactions": 3414
+          "open": 1330.0,
+          "high": 1430.0,
+          "low": 1230.0,
+          "close": 1420.0,
+          "change": 55.0,
+          "change_pct": 4.0293,
+          "volume_shares": 7189000,
+          "value_twd": 9476260000,
+          "transactions": 5553
         },
         {
           "market": "TPEX",
-          "date": "2026-12-15",
-          "code": "1815",
-          "name": "富喬",
-          "open": 97.5,
-          "high": 103.0,
-          "low": 96.6,
-          "close": 98.5,
-          "change": -0.6,
-          "change_pct": -0.6054,
-          "volume_shares": 50028000,
-          "value_twd": 4970409000,
-          "transactions": 26541
-        },
-        {
-          "market": "TPEX",
-          "date": "2026-12-15",
-          "code": "3491",
-          "name": "昇達科",
-          "open": 1350.0,
-          "high": 1475.0,
-          "low": 1340.0,
-          "close": 1430.0,
-          "change": 50.0,
-          "change_pct": 3.6232,
-          "volume_shares": 3115000,
-          "value_twd": 4410350000,
-          "transactions": 2717
-        },
-        {
-          "market": "TPEX",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "code": "8299",
           "name": "群聯",
-          "open": 1420.0,
-          "high": 1440.0,
-          "low": 1350.0,
-          "close": 1420.0,
-          "change": null,
-          "change_pct": null,
-          "volume_shares": 2709000,
-          "value_twd": 3801715000,
-          "transactions": 2188
+          "open": 1390.0,
+          "high": 1560.0,
+          "low": 1325.0,
+          "close": 1560.0,
+          "change": 140.0,
+          "change_pct": 9.8592,
+          "volume_shares": 4734000,
+          "value_twd": 6850740000,
+          "transactions": 3819
         },
         {
           "market": "TPEX",
-          "date": "2026-12-15",
-          "code": "6223",
-          "name": "旺矽",
-          "open": 3865.0,
-          "high": 4010.0,
-          "low": 3665.0,
-          "close": 3700.0,
-          "change": -225.0,
-          "change_pct": -5.7325,
-          "volume_shares": 947000,
-          "value_twd": 3575205000,
-          "transactions": 868
+          "date": "2026-12-16",
+          "code": "3324",
+          "name": "雙鴻",
+          "open": 748.0,
+          "high": 802.0,
+          "low": 689.0,
+          "close": 785.0,
+          "change": 20.0,
+          "change_pct": 2.6144,
+          "volume_shares": 7644000,
+          "value_twd": 5726379000,
+          "transactions": 6361
         },
         {
           "market": "TPEX",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
+          "code": "3260",
+          "name": "威剛",
+          "open": 261.0,
+          "high": 290.5,
+          "low": 257.0,
+          "close": 290.5,
+          "change": 26.0,
+          "change_pct": 9.8299,
+          "volume_shares": 20416000,
+          "value_twd": 5671984500,
+          "transactions": 14513
+        },
+        {
+          "market": "TPEX",
+          "date": "2026-12-16",
           "code": "5274",
           "name": "信驊",
-          "open": 10835.0,
-          "high": 11120.0,
-          "low": 10420.0,
-          "close": 10600.0,
-          "change": -425.0,
-          "change_pct": -3.8549,
-          "volume_shares": 295000,
-          "value_twd": 3153165000,
-          "transactions": 290
+          "open": 10600.0,
+          "high": 11660.0,
+          "low": 9825.0,
+          "close": 11660.0,
+          "change": 1060.0,
+          "change_pct": 10.0,
+          "volume_shares": 498000,
+          "value_twd": 5463345000,
+          "transactions": 475
         },
         {
           "market": "TPEX",
-          "date": "2026-12-15",
-          "code": "6488",
-          "name": "環球晶",
-          "open": 486.0,
-          "high": 498.0,
-          "low": 460.0,
-          "close": 473.0,
-          "change": -18.0,
-          "change_pct": -3.666,
-          "volume_shares": 6211000,
-          "value_twd": 2957653500,
-          "transactions": 5191
+          "date": "2026-12-16",
+          "code": "1815",
+          "name": "富喬",
+          "open": 97.2,
+          "high": 100.5,
+          "low": 88.7,
+          "close": 97.0,
+          "change": -1.5,
+          "change_pct": -1.5228,
+          "volume_shares": 57367000,
+          "value_twd": 5448762000,
+          "transactions": 33455
         },
         {
           "market": "TPEX",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
+          "code": "3491",
+          "name": "昇達科",
+          "open": 1405.0,
+          "high": 1515.0,
+          "low": 1290.0,
+          "close": 1470.0,
+          "change": 40.0,
+          "change_pct": 2.7972,
+          "volume_shares": 2869000,
+          "value_twd": 4040730000,
+          "transactions": 2678
+        },
+        {
+          "market": "TPEX",
+          "date": "2026-12-16",
           "code": "3374",
           "name": "精材",
-          "open": 254.0,
-          "high": 265.5,
-          "low": 239.0,
-          "close": 245.5,
-          "change": -18.0,
-          "change_pct": -6.8311,
-          "volume_shares": 10518000,
-          "value_twd": 2632347000,
-          "transactions": 7091
+          "open": 238.5,
+          "high": 258.5,
+          "low": 221.0,
+          "close": 254.0,
+          "change": 8.5,
+          "change_pct": 3.4623,
+          "volume_shares": 16767000,
+          "value_twd": 3994496500,
+          "transactions": 9386
+        },
+        {
+          "market": "TPEX",
+          "date": "2026-12-16",
+          "code": "6223",
+          "name": "旺矽",
+          "open": 3680.0,
+          "high": 3890.0,
+          "low": 3330.0,
+          "close": 3810.0,
+          "change": 110.0,
+          "change_pct": 2.973,
+          "volume_shares": 1082000,
+          "value_twd": 3912840000,
+          "transactions": 1041
         }
       ]
     },
@@ -405,73 +399,73 @@
     "top_buy": [
       {
         "market": "TWSE",
-        "code": "2618",
-        "name": "長榮航",
-        "foreign_net_shares": 11264283,
-        "foreign_net_lots": 11264.3
-      },
-      {
-        "market": "TWSE",
-        "code": "1303",
-        "name": "南亞",
-        "foreign_net_shares": 10350180,
-        "foreign_net_lots": 10350.2
-      },
-      {
-        "market": "TWSE",
-        "code": "6505",
-        "name": "台塑化",
-        "foreign_net_shares": 9436117,
-        "foreign_net_lots": 9436.1
-      },
-      {
-        "market": "TWSE",
-        "code": "3189",
-        "name": "景碩",
-        "foreign_net_shares": 8507334,
-        "foreign_net_lots": 8507.3
-      },
-      {
-        "market": "TWSE",
-        "code": "4958",
-        "name": "臻鼎-KY",
-        "foreign_net_shares": 6711760,
-        "foreign_net_lots": 6711.8
-      },
-      {
-        "market": "TWSE",
-        "code": "3231",
-        "name": "緯創",
-        "foreign_net_shares": 6533390,
-        "foreign_net_lots": 6533.4
-      },
-      {
-        "market": "TWSE",
-        "code": "2412",
-        "name": "中華電",
-        "foreign_net_shares": 6486380,
-        "foreign_net_lots": 6486.4
-      },
-      {
-        "market": "TWSE",
-        "code": "8046",
-        "name": "南電",
-        "foreign_net_shares": 4382471,
-        "foreign_net_lots": 4382.5
-      },
-      {
-        "market": "TWSE",
-        "code": "4763",
-        "name": "材料*-KY",
-        "foreign_net_shares": 4228409,
-        "foreign_net_lots": 4228.4
+        "code": "2409",
+        "name": "友達",
+        "foreign_net_shares": 33379064,
+        "foreign_net_lots": 33379.1
       },
       {
         "market": "TWSE",
         "code": "2891",
         "name": "中信金",
-        "foreign_net_shares": 3892527,
-        "foreign_net_lots": 3892.5
+        "foreign_net_shares": 28268529,
+        "foreign_net_lots": 28268.5
+      },
+      {
+        "market": "TWSE",
+        "code": "2618",
+        "name": "長榮航",
+        "foreign_net_shares": 22901331,
+        "foreign_net_lots": 22901.3
+      },
+      {
+        "market": "TWSE",
+        "code": "3481",
+        "name": "群創",
+        "foreign_net_shares": 19993111,
+        "foreign_net_lots": 19993.1
+      },
+      {
+        "market": "TWSE",
+        "code": "2303",
+        "name": "聯電",
+        "foreign_net_shares": 17683609,
+        "foreign_net_lots": 17683.6
+      },
+      {
+        "market": "TWSE",
+        "code": "6770",
+        "name": "力積電",
+        "foreign_net_shares": 12510743,
+        "foreign_net_lots": 12510.7
+      },
+      {
+        "market": "TWSE",
+        "code": "2317",
+        "name": "鴻海",
+        "foreign_net_shares": 12154185,
+        "foreign_net_lots": 12154.2
+      },
+      {
+        "market": "TWSE",
+        "code": "1402",
+        "name": "遠東新",
+        "foreign_net_shares": 11257353,
+        "foreign_net_lots": 11257.4
+      },
+      {
+        "market": "TWSE",
+        "code": "6505",
+        "name": "台塑化",
+        "foreign_net_shares": 10060190,
+        "foreign_net_lots": 10060.2
+      },
+      {
+        "market": "TWSE",
+        "code": "3231",
+        "name": "緯創",
+        "foreign_net_shares": 8639292,
+        "foreign_net_lots": 8639.3
       }
     ],
     "top_sell": [
@@ -479,71 +473,71 @@
         "market": "TWSE",
         "code": "2887",
         "name": "台新新光金",
-        "foreign_net_shares": -21210290,
-        "foreign_net_lots": -21210.3
-      },
-      {
-        "market": "TWSE",
-        "code": "1802",
-        "name": "台玻",
-        "foreign_net_shares": -19156240,
-        "foreign_net_lots": -19156.2
+        "foreign_net_shares": -33484772,
+        "foreign_net_lots": -33484.8
       },
       {
         "market": "TWSE",
         "code": "2883",
         "name": "凱基金",
-        "foreign_net_shares": -13348230,
-        "foreign_net_lots": -13348.2
-      },
-      {
-        "market": "TWSE",
-        "code": "2330",
-        "name": "台積電",
-        "foreign_net_shares": -9501813,
-        "foreign_net_lots": -9501.8
+        "foreign_net_shares": -32187941,
+        "foreign_net_lots": -32187.9
       },
       {
         "market": "TWSE",
         "code": "2890",
         "name": "永豐金",
-        "foreign_net_shares": -9213023,
-        "foreign_net_lots": -9213.0
+        "foreign_net_shares": -26191141,
+        "foreign_net_lots": -26191.1
       },
       {
         "market": "TWSE",
-        "code": "2610",
-        "name": "華航",
-        "foreign_net_shares": -8949823,
-        "foreign_net_lots": -8949.8
+        "code": "3702",
+        "name": "大聯大",
+        "foreign_net_shares": -13971760,
+        "foreign_net_lots": -13971.8
       },
       {
         "market": "TWSE",
-        "code": "2324",
-        "name": "仁寶",
-        "foreign_net_shares": -7712921,
-        "foreign_net_lots": -7712.9
+        "code": "2603",
+        "name": "長榮",
+        "foreign_net_shares": -7960832,
+        "foreign_net_lots": -7960.8
       },
       {
         "market": "TWSE",
-        "code": "2002",
-        "name": "中鋼",
-        "foreign_net_shares": -5869489,
-        "foreign_net_lots": -5869.5
+        "code": "3036",
+        "name": "文曄",
+        "foreign_net_shares": -7826278,
+        "foreign_net_lots": -7826.3
+      },
+      {
+        "market": "TWSE",
+        "code": "2313",
+        "name": "華通",
+        "foreign_net_shares": -7055549,
+        "foreign_net_lots": -7055.5
       },
       {
         "market": "TWSE",
         "code": "2884",
         "name": "玉山金",
-        "foreign_net_shares": -5462775,
-        "foreign_net_lots": -5462.8
+        "foreign_net_shares": -6588975,
+        "foreign_net_lots": -6589.0
       },
       {
         "market": "TWSE",
-        "code": "2882",
-        "name": "國泰金",
-        "foreign_net_shares": -5425201,
-        "foreign_net_lots": -5425.2
+        "code": "2610",
+        "name": "華航",
+        "foreign_net_shares": -6232399,
+        "foreign_net_lots": -6232.4
+      },
+      {
+        "market": "TWSE",
+        "code": "6116",
+        "name": "彩晶",
+        "foreign_net_shares": -5287254,
+        "foreign_net_lots": -5287.3
       }
     ]
   },
