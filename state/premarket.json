@@ -1,50 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:40:00+08:00",
-  "as_of": "2026-12-17 08:40",
-  "headline": "美股在12/15(台北時間12/16凌晨)道瓊重挫786點、那指科技股重傷的拋售後,12/16僅見有限反彈——輝達、美光等半導體股領漲,美光股價勁揚逾6%帶動費半回穩;但聯準會1月再升息機率已彈升至約7成,且日銀今明兩日(12/17-18)會議市場普遍預期升息至1.5%、創1995年以來新高,加上輝達晶片出口中國爭議仍在美國國會延燒,顯示鷹派貨幣環境與地緣政治風險仍是壓抑反彈力道的主要變數,台股開盤須留意台積電、聯發科等權值股能否在此氛圍下守穩。",
+  "generated_at": "2026-12-18T08:36:00+08:00",
+  "as_of": "2026-12-18 08:36",
+  "headline": "美股AI晶片股12/17(台北時間12/18凌晨)強彈,輝達飆漲近12%、那斯達克大漲4.14%創今年次高單日漲幅,商務部長盧特尼克國會作證未爆新料、Anthropic傳洽購輝達晶片的樂觀消息帶動超跌反彈,為台股開盤注入激情;惟美光財報雖創歷史新高仍遭盤後獲利了結,加上日銀今日利率會議將於台股開盤後(約台北11時)公布結果(市場預期升息至1.5%、創1995年以來新高),政策與獲利了結風險未解,台積電、聯發科等權值股能否延續強彈值得留意。",
   "items": [
     {
       "category": "總經",
-      "text": "美股12/16嘗試反彈,輝達、美光等晶片股領漲,那斯達克表現優於大盤,但整體仍處於上週二(12/15)重挫、道瓊抹去2026年以來全部漲幅後的脆弱格局。",
-      "source_name": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-      "date": "2026-12-16"
+      "text": "美股12/17(週四)強彈,標普500大漲3.19%收7,196.60點、創今年第二大單日漲幅,那斯達克大漲4.14%收24,420.18點,輝達單日飆漲近12%,帶動超跌的AI晶片股全面反彈。",
+      "source_name": "The Motley Fool",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+      "date": "2026-12-17"
     },
     {
-      "category": "總經",
-      "text": "美光(Micron)股價12/16上漲約6%,帶動費城半導體指數同步走強,為台積電ADR及台股半導體類股提供反彈氣氛。",
-      "source_name": "The Motley Fool",
-      "source_url": "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6",
-      "date": "2026-12-16"
+      "category": "企業",
+      "text": "彭博報導Anthropic傳洽談募資約170億美元、部分資金用於採購輝達晶片,加上商務部長盧特尼克12/17赴參議院銀行委員會作證輝達晶片出口中國爭議未爆出新事證,兩大消息共同點燃本波AI股超跌反彈。",
+      "source_name": "Quartz(引述Bloomberg)",
+      "source_url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks",
+      "date": "2026-12-17"
     },
     {
       "category": "政策",
-      "text": "Kalshi預測市場顯示,聯準會1月27日FOMC再升息1碼的機率升至約70%,較12月8日的56%明顯跳升,反映市場對鷹派升息路徑的預期持續強化。",
-      "source_name": "Kalshi News",
-      "source_url": "https://news.kalshi.com/p/fed-interest-rate-odds-january-hike-chances-surge-to-70-after-december-increase",
+      "text": "商務部長盧特尼克12/17在參議院銀行委員會作證,就輝達晶片是否經其部門流入中國一事反擊議員質疑並稱「我沒什麼好隱瞞」,聽證未出現新的不利證據,短線降低輝達遭進一步監管出手的政治風險。",
+      "source_name": "Newsweek",
+      "source_url": "https://newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "新聞",
+      "text": "路透報導輝達已通知中國客戶暫停出貨L20、RTX Pro 5000/5500/6000D等四款符合美國出口管制的AI晶片,並取消原訂12月少量出貨RTX Pro 5500的計畫,顯示華府對出口合規審查加強、輝達對中策略出現劇烈轉向。",
+      "source_name": "南華早報(SCMP)",
+      "source_url": "https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
       "date": "2026-12-15"
     },
     {
+      "category": "企業",
+      "text": "美光12/17盤後公布2027會計年度首季(截至12/3)營收633.6億美元,優於財測高標並創歷史新高,HBM產能據稱已排到2027年全數售罄,但股價盤後仍遭獲利了結走低,顯示市場對記憶體循環高點已有疑慮。",
+      "source_name": "美光科技(SEC 8-K)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "date": "2026-12-17"
+    },
+    {
       "category": "政策",
-      "text": "據共同社報導,日本銀行可能於今明兩日(12/17-18)的會議將政策利率自約1.25%上調至約1.5%,若成真將是日銀自1995年以來的最高水準,也是今年第3次升息(37年來最快升息步調),植田總裁先前已暗示升息空間,但日銀仍將視市場狀況做最終判斷。",
+      "text": "日本銀行12/17-18召開的貨幣政策會議將於台北時間今日上午(約台股開盤後、中午前後)公布決議,市場普遍預期政策利率將自1.25%上調至1.5%、創1995年以來新高,若成真將是日銀今年第3度升息。",
       "source_name": "共同社(經由神奈川新聞)",
       "source_url": "https://www.kanaloco.jp/news/social/article-1326519.html",
       "date": "2026-12-06"
     },
     {
-      "category": "企業",
-      "text": "大摩估算11月NVL72等效機櫃產量約8,800櫃,緯創機櫃換算量單月成長近9成、增速超越鴻海與廣達,鴻海11月約3,000櫃、廣達約1,900櫃,顯示AI伺服器代工供應鏈出貨持續加速。",
-      "source_name": "Yahoo奇摩股市",
-      "source_url": "https://tw.stock.yahoo.com/news/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%B3%BA%E7%BF%BB%E5%A4%A9-%E5%9C%8B%E9%9A%9B%E6%95%B8%E6%93%9A%E5%96%8A%E5%B8%82%E5%A0%B4%E5%B0%87%E7%BF%BB%E5%80%8D%E6%88%90%E9%95%B7-%E5%8F%B0%E7%81%A3odm%E7%AC%91%E9%96%8B%E6%87%B7-%E9%B4%BB%E6%B5%B7-%E5%BB%A3%E9%81%94-043000345.html",
-      "date": "2026-12-13"
-    },
-    {
-      "category": "新聞",
-      "text": "輝達執行長黃仁勳11月因涉中國情報間諜爭議辭任,財務長柯蕾特·克雷斯(Colette Kress)暫代執行長;國會對輝達晶片出口中國的質詢持續延燒,12/10黃仁勳在國會的致歉未能平息議員怒火,為AI供應鏈增添政治風險變數。",
-      "source_name": "Times Free Press (AP)",
-      "source_url": "https://www.timesfreepress.com/news/2026/dec/10/nvidia-ceo-jensen-huangs-apology-does-little-to-calm-roiling-anger-on-capitol-hill/",
-      "date": "2026-12-10"
+      "category": "總經",
+      "text": "聯準會12/9以12比0一致決議升息1碼至4.00%-4.25%,並上修點陣圖暗示2027年還有2次升息;預測市場顯示明年1/27 FOMC再升息機率仍偏高(約5至7成區間),鷹派貨幣環境與本波風險性資產反彈形成拉扯。",
+      "source_name": "CryptoBriefing",
+      "source_url": "https://cryptobriefing.com/fed-raises-rates-signals-more-hikes-in-2027-to-fight-inflation/",
+      "date": "2026-12-09"
     }
   ]
 }
