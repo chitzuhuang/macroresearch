@@ -1,56 +1,49 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:36:00+08:00",
-  "as_of": "2026-12-18 08:36",
-  "headline": "美股AI晶片股12/17(台北時間12/18凌晨)強彈,輝達飆漲近12%、那斯達克大漲4.14%創今年次高單日漲幅,商務部長盧特尼克國會作證未爆新料、Anthropic傳洽購輝達晶片的樂觀消息帶動超跌反彈,為台股開盤注入激情;惟美光財報雖創歷史新高仍遭盤後獲利了結,加上日銀今日利率會議將於台股開盤後(約台北11時)公布結果(市場預期升息至1.5%、創1995年以來新高),政策與獲利了結風險未解,台積電、聯發科等權值股能否延續強彈值得留意。",
+  "generated_at": "2026-12-22T08:35:00+08:00",
+  "as_of": "2026-12-22 08:35",
+  "headline": "美股12/21(週一)收高、標普500連四日上漲但半導體股因國會對中AI晶片出口管制法案卡關而表現分歧,加上日銀12/18升息至1.5%(12/21生效)、美國11月PCE物價報告將於明日(12/23)公布作為聯準會鷹派路徑的下一個檢驗點,台股在記憶體供需吃緊、AI供應鏈急單的結構性多頭敘事下,今日仍須留意政策與利率風險對權值股評價的擾動。",
   "items": [
     {
-      "category": "總經",
-      "text": "美股12/17(週四)強彈,標普500大漲3.19%收7,196.60點、創今年第二大單日漲幅,那斯達克大漲4.14%收24,420.18點,輝達單日飆漲近12%,帶動超跌的AI晶片股全面反彈。",
-      "source_name": "The Motley Fool",
-      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
-      "date": "2026-12-17"
+      "category": "政策",
+      "text": "日本央行12/18決議升息0.25個百分點至1.5%左右,為1995年以來最高水準,也是日銀今年第三度升息(1989年以來首見年內升息3次),新政策利率自12/21(週一)起生效,植田總裁未明確表態下次升息時機。",
+      "source_name": "大和總研(DIR)",
+      "source_url": "https://www.dir.co.jp/report/research/economics/japan/20261218_026266.html",
+      "date": "2026-12-18"
     },
     {
-      "category": "企業",
-      "text": "彭博報導Anthropic傳洽談募資約170億美元、部分資金用於採購輝達晶片,加上商務部長盧特尼克12/17赴參議院銀行委員會作證輝達晶片出口中國爭議未爆出新事證,兩大消息共同點燃本波AI股超跌反彈。",
-      "source_name": "Quartz(引述Bloomberg)",
-      "source_url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks",
-      "date": "2026-12-17"
+      "category": "總經",
+      "text": "美股12/21(週一)收高,標普500上漲0.7%收7,349.16點、連四日上漲,那斯達克收25,017點、道瓊收49,799.83點,但半導體股因市場憂心國會收緊對中AI晶片出口管制而表現分歧,限制那斯達克漲幅,輝達小漲0.16%收141.44美元。",
+      "source_name": "Eurasia Business News",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+      "date": "2026-12-21"
     },
     {
       "category": "政策",
-      "text": "商務部長盧特尼克12/17在參議院銀行委員會作證,就輝達晶片是否經其部門流入中國一事反擊議員質疑並稱「我沒什麼好隱瞞」,聽證未出現新的不利證據,短線降低輝達遭進一步監管出手的政治風險。",
-      "source_name": "Newsweek",
-      "source_url": "https://newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
-      "date": "2026-12-17"
+      "text": "美國2027財年國防授權法案(NDAA)原規劃納入對中國最嚴格的AI晶片與半導體設備出口管制(含輝達等先進晶片18個月禁運、ASML維修設限等條款),因12/10眾議院共和黨內部反彈而延宕表決,法案進度至今懸而未決,為AI晶片供應鏈增添政策不確定性。",
+      "source_name": "CryptoBriefing",
+      "source_url": "https://cryptobriefing.com/congress-ai-chip-export-controls-ndaa/",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "總經",
+      "text": "美國商務部經濟分析局將於12/23公布11月PCE物價指數,是聯準會12/9-10決議升息1碼至4.00%-4.25%、點陣圖暗示2027年恐再升息2碼後,市場檢驗其鷹派路徑的首個關鍵通膨數據,牽動美股與台股資金成本預期。",
+      "source_name": "美國商務部經濟分析局(BEA)",
+      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+      "date": "2026-12-23"
     },
     {
       "category": "新聞",
-      "text": "路透報導輝達已通知中國客戶暫停出貨L20、RTX Pro 5000/5500/6000D等四款符合美國出口管制的AI晶片,並取消原訂12月少量出貨RTX Pro 5500的計畫,顯示華府對出口合規審查加強、輝達對中策略出現劇烈轉向。",
-      "source_name": "南華早報(SCMP)",
-      "source_url": "https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-      "date": "2026-12-15"
+      "text": "TVBS報導指出,AI資料中心需求成長速度超越新產能建置速度,全球記憶體缺貨潮恐延續至2027年多數時間、甚至2028年初才可望緩解;南亞科總經理李培瑛表示新廠Fab 5A預計明年第一季裝機,但下半年才能產出晶圓,短期供給仍吃緊。",
+      "source_name": "TVBS",
+      "source_url": "https://news.tvbs.com.tw/tech/4067244",
+      "date": "2026-12-18"
     },
     {
       "category": "企業",
-      "text": "美光12/17盤後公布2027會計年度首季(截至12/3)營收633.6億美元,優於財測高標並創歷史新高,HBM產能據稱已排到2027年全數售罄,但股價盤後仍遭獲利了結走低,顯示市場對記憶體循環高點已有疑慮。",
-      "source_name": "美光科技(SEC 8-K)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-      "date": "2026-12-17"
-    },
-    {
-      "category": "政策",
-      "text": "日本銀行12/17-18召開的貨幣政策會議將於台北時間今日上午(約台股開盤後、中午前後)公布決議,市場普遍預期政策利率將自1.25%上調至1.5%、創1995年以來新高,若成真將是日銀今年第3度升息。",
-      "source_name": "共同社(經由神奈川新聞)",
-      "source_url": "https://www.kanaloco.jp/news/social/article-1326519.html",
-      "date": "2026-12-06"
-    },
-    {
-      "category": "總經",
-      "text": "聯準會12/9以12比0一致決議升息1碼至4.00%-4.25%,並上修點陣圖暗示2027年還有2次升息;預測市場顯示明年1/27 FOMC再升息機率仍偏高(約5至7成區間),鷹派貨幣環境與本波風險性資產反彈形成拉扯。",
-      "source_name": "CryptoBriefing",
-      "source_url": "https://cryptobriefing.com/fed-raises-rates-signals-more-hikes-in-2027-to-fight-inflation/",
+      "text": "TrendForce現貨價報告指出,DRAM與NAND現貨價跌勢加速,512GB TLC NAND晶圓現貨價單週重挫逾20%,年底買方因終端消費需求疲弱缺乏補貨動機、以去化既有庫存為主,與合約價仍偏強的走勢出現分歧,反映記憶體循環高點疑慮未解。",
+      "source_name": "TrendForce",
+      "source_url": "https://www.trendforce.com/news/2026-12-09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs",
       "date": "2026-12-09"
     }
   ]
