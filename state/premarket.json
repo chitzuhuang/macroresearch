@@ -1,50 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:35:00+08:00",
-  "as_of": "2026-12-22 08:35",
-  "headline": "美股12/21(週一)收高、標普500連四日上漲但半導體股因國會對中AI晶片出口管制法案卡關而表現分歧,加上日銀12/18升息至1.5%(12/21生效)、美國11月PCE物價報告將於明日(12/23)公布作為聯準會鷹派路徑的下一個檢驗點,台股在記憶體供需吃緊、AI供應鏈急單的結構性多頭敘事下,今日仍須留意政策與利率風險對權值股評價的擾動。",
+  "generated_at": "2026-12-23T08:35:00+08:00",
+  "as_of": "2026-12-23 08:35",
+  "headline": "美國眾議院12/21以331比0通過整合AI監督、晶片安全與MATCH三法案的「出口管制現代化法案」並送交川普簽署,激化美中科技戰疑慮,拖累台股12/22重挫853點(跌2.16%)收38,667點、台積電跌破月線收2,145元,外資同步賣超158億元,加上美股晶片股領跌、輝達遭標普下調信評,今日開盤須留意政策與外資賣壓雙重考驗,並關注稍晚公布的美國11月PCE物價報告對聯準會升息路徑的驗證。",
   "items": [
     {
       "category": "政策",
-      "text": "日本央行12/18決議升息0.25個百分點至1.5%左右,為1995年以來最高水準,也是日銀今年第三度升息(1989年以來首見年內升息3次),新政策利率自12/21(週一)起生效,植田總裁未明確表態下次升息時機。",
-      "source_name": "大和總研(DIR)",
-      "source_url": "https://www.dir.co.jp/report/research/economics/japan/20261218_026266.html",
-      "date": "2026-12-18"
-    },
-    {
-      "category": "總經",
-      "text": "美股12/21(週一)收高,標普500上漲0.7%收7,349.16點、連四日上漲,那斯達克收25,017點、道瓊收49,799.83點,但半導體股因市場憂心國會收緊對中AI晶片出口管制而表現分歧,限制那斯達克漲幅,輝達小漲0.16%收141.44美元。",
-      "source_name": "Eurasia Business News",
-      "source_url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+      "text": "美國眾議院12/21以331票對0票通過整合「AI監督法案」「晶片安全法案」與「MATCH法案」的出口管制現代化法案,緊接在參議院12/20以一致同意方式通過之後,法案已送交川普總統簽署,白宮尚未證實是否會簽署生效。",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
       "date": "2026-12-21"
     },
     {
       "category": "政策",
-      "text": "美國2027財年國防授權法案(NDAA)原規劃納入對中國最嚴格的AI晶片與半導體設備出口管制(含輝達等先進晶片18個月禁運、ASML維修設限等條款),因12/10眾議院共和黨內部反彈而延宕表決,法案進度至今懸而未決,為AI晶片供應鏈增添政策不確定性。",
-      "source_name": "CryptoBriefing",
-      "source_url": "https://cryptobriefing.com/congress-ai-chip-export-controls-ndaa/",
+      "text": "法案通過前,中國外交部與商務部已多次警告若美方執意推動晶片、AI與運算相關出口管制法案,將採取「反制措施」,法案正式通過並待總統簽署後,美中科技戰進一步升溫的地緣政治風險提高。",
+      "source_name": "CGTN",
+      "source_url": "https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/share_amp.html",
       "date": "2026-12-10"
     },
     {
       "category": "總經",
-      "text": "美國商務部經濟分析局將於12/23公布11月PCE物價指數,是聯準會12/9-10決議升息1碼至4.00%-4.25%、點陣圖暗示2027年恐再升息2碼後,市場檢驗其鷹派路徑的首個關鍵通膨數據,牽動美股與台股資金成本預期。",
-      "source_name": "美國商務部經濟分析局(BEA)",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
-      "date": "2026-12-23"
+      "text": "美股12/22(週二)受晶片股重挫拖累收黑,標普500指數跌0.4%收7,318.07點、那斯達克跌1.1%、道瓊小跌18.6點收49,781.23點,終結四連漲;輝達重挫4.6%(標普全球同步以出口管制違規調查為由調降輝達信評)、超微跌5.8%、艾司摩爾(ASML)美股跌逾4%並警告法案恐惡化晶片短缺。",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "date": "2026-12-22"
     },
     {
       "category": "新聞",
-      "text": "TVBS報導指出,AI資料中心需求成長速度超越新產能建置速度,全球記憶體缺貨潮恐延續至2027年多數時間、甚至2028年初才可望緩解;南亞科總經理李培瑛表示新廠Fab 5A預計明年第一季裝機,但下半年才能產出晶圓,短期供給仍吃緊。",
-      "source_name": "TVBS",
-      "source_url": "https://news.tvbs.com.tw/tech/4067244",
-      "date": "2026-12-18"
+      "text": "台股12/22重挫853.2點(跌2.16%)收38,667.49點,失守3萬9關卡與月線,盤中一度下探38,549點;台積電收2,145元、跌50元(跌2.28%)、跌破月線2,152元,成交值472.96億元居全市場之冠,主因為美眾院通過晶片出口管制法案引爆美中科技戰疑慮,台股與新台幣同步走弱。",
+      "source_name": "newsdaily.tw",
+      "source_url": "https://newsdaily.tw/news/a89ecuck9zr",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "新聞",
+      "text": "台股三大法人12/22合計賣超新台幣191.27億元,其中外資賣超158.11億元、終止連兩日買超,台積電同遭外資提款約142億元(約6,570張),位列外資賣超個股前十大。",
+      "source_name": "Yahoo奇摩股市",
+      "source_url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%85%E5%8F%B0%E8%82%A1191-27%E5%84%84%E5%85%83-071621353.html",
+      "date": "2026-12-22"
     },
     {
       "category": "企業",
-      "text": "TrendForce現貨價報告指出,DRAM與NAND現貨價跌勢加速,512GB TLC NAND晶圓現貨價單週重挫逾20%,年底買方因終端消費需求疲弱缺乏補貨動機、以去化既有庫存為主,與合約價仍偏強的走勢出現分歧,反映記憶體循環高點疑慮未解。",
-      "source_name": "TrendForce",
-      "source_url": "https://www.trendforce.com/news/2026-12-09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs",
-      "date": "2026-12-09"
+      "text": "台積電ADR 12/22(美股當日)下跌10.95美元、跌幅3.06%收347.09美元,以當日匯率33.120元換算約當台股2,299.12元,反映美股晶片類股續承壓,為台股今日開盤前的重要領先指標。",
+      "source_name": "Yahoo奇摩股市",
+      "source_url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr22%E6%97%A5%E4%B8%8B%E8%B7%8C10-95%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%853-06-%E6%8A%98%E5%8F%B0%E8%82%A12299-12%E5%85%83-233104667.html",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "總經",
+      "text": "美國商務部經濟分析局將於台北時間今晚(美東時間12/23)公布11月PCE物價指數,是聯準會12月FOMC決議升息1碼至4.00%-4.25%、點陣圖暗示2027年恐再升息後,市場檢驗其鷹派路徑的下一個關鍵通膨數據。",
+      "source_name": "美國商務部經濟分析局(BEA)",
+      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+      "date": "2026-12-23"
     }
   ]
 }
