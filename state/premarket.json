@@ -1,50 +1,64 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:34:00+08:00",
-  "as_of": "2026-12-31 08:34",
-  "headline": "今日(12/31)為台股2026年封關日,美股聯準會12月會議紀要偏鷹(幾乎全體官員認為2027年仍需升息)疊加《出口管制現代化法案》明(1/1)生效前晶片股領跌,美股連三日下跌、費半重挫,三大法人昨日轉為同步賣超、外資台指期空單增加,台股封關面臨月線38,619點與39,000點整數關卡保衛戰;惟美中貿易休兵已於12/23宣布展延至2027年7/10、稀土出口暫停同步延長,地緣政策面風險暫獲緩解,為下檔提供一定緩衝。",
+  "generated_at": "2027-01-01T08:45:00+08:00",
+  "as_of": "2027-01-01 08:45",
+  "headline": "今日(1/1)台股與美股同步因元旦(中華民國開國紀念日)休市,下一個交易日為1/4;但封關日(12/31)已留下多重變數待開紅盤時一次反應 — 美股受伊朗軍事行動疑慮與銅關稅衝擊四連月收黑、新台幣貶至33.088元創23年最弱封關價、中國12月官方PMI連3個月處收縮區間,以及美國《出口管制現代化法案》已於1/1在川普未簽署下正式生效、全面封殺輝達等先進AI晶片輸中,晶片供應鏈政策風險仍是台股開紅盤後最大不確定性來源。",
   "items": [
     {
+      "category": "政策",
+      "text": "台灣證券交易所公告,1月1日(五)中華民國開國紀念日集中交易市場休市一天,加計週末台股將連續休市3天,下一個交易日為1月4日(一)。",
+      "source_name": "台灣證券交易所(TWSE)",
+      "source_url": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "政策",
+      "text": "美國《出口管制現代化法案》於2027年1月1日在川普總統未簽署下正式生效,對輝達Blackwell等「限制級」先進AI晶片全面禁止出口至中國等疑慮國家,對H200等「涵蓋級」晶片仍可申請許可但須經國會15日審查,同時違規罰則提高四倍、追溯期拉長至10年,為新年度晶片供應鏈最大政策變數。",
+      "source_name": "Troutman Pepper Locke",
+      "source_url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "新聞",
+      "text": "美股2026年最後交易日(12/31)收黑:標普500指數跌0.9%收7,265.61點、那斯達克指數跌1%收24,493.17點、道瓊指數跌441.73點收49,520.78點,主因市場傳川普考慮對伊朗發動新一輪軍事行動、擬對精煉銅加徵15%關稅,疊加公債殖利率走升與聯準會升息預期升溫;惟全年計,標普仍上漲6.1%、那指上漲5.4%、道瓊上漲約3%。",
+      "source_name": "ABC News",
+      "source_url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+      "date": "2026-12-31"
+    },
+    {
       "category": "總經",
-      "text": "美國聯準會公布12月FOMC會議紀要,幾乎所有與會官員皆認為2027年仍有必要進一步升息、且多數官員判斷抗通膨進展已停滯,部分官員甚至認為若通膨未見明顯改善,不排除一次升息2碼;市場解讀偏鷹,為美股近日連跌主因之一。",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "date": "2026-12-30"
-    },
-    {
-      "category": "新聞",
-      "text": "美股12/30(美東時間週三)收黑連三跌:標普500指數跌0.84%收7,331.44點(創12/22以來新低)、道瓊指數跌0.98%收49,962.51點(失守5萬點關卡)、那斯達克指數跌0.83%收24,729.82點,全市場近86%個股收黑;費城半導體指數同步重挫,輝達、美光、博通等晶片股在《出口管制現代化法案》本週五生效前領跌。",
-      "source_name": "EurasiaBusinessNews(綜合外電)",
-      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
-      "date": "2026-12-30"
-    },
-    {
-      "category": "政策",
-      "text": "美國《出口管制現代化法案》確定在川普不簽署下於2027年1月1日自動生效,將先進AI晶片分級列管:輝達Blackwell等「限制級」晶片全面禁止對中國等疑慮國家出口,H200等「涵蓋級」晶片仍可申請許可但須經國會15日審查,同時擴大晶片製造設備出口管制並提高違規罰則,為半導體供應鏈新年度最大政策變數。",
-      "source_name": "TokenPost(綜合美聯社報導)",
-      "source_url": "https://www.tokenpost.com/news/regulation/83524",
-      "date": "2026-12-29"
-    },
-    {
-      "category": "政策",
-      "text": "美國財長貝森特與貿易代表葛里爾12/23宣布,美中貿易休兵再展延6個月至2027年7月10日,原訂2027年1/10到期的稀土出口管制暫停令同步延長,中國將持續對稀土、鎵、鍺、銻、石墨對美終端用戶核發一般許可;惟路透同日報導北京仍在評估擴大稀土出口限制甚至全面禁運以反制晶片法案,顯示政策面緩和與反制風險並存。",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "date": "2026-12-23"
-    },
-    {
-      "category": "新聞",
-      "text": "台股封關日前夕三大法人轉為同步賣超,合計賣超85.44億元,其中外資賣超164.41億元、終止連四買,外資台指期淨空單增加2,558口至104,552口高檔;法人指出在美股連跌、費半重挫衝擊下,封關日主要情境為在39,000點整數關卡附近震盪,若失守則下看月線38,619點支撐。",
+      "text": "中國國家統計局公布12月官方製造業PMI為49.5%,較11月微升0.1個百分點,但連續第3個月處於50榮枯線下方,新訂單指數續降至49.3%,顯示內需動能仍顯不足;非製造業商務活動指數回升至50.0%重返擴張區間。",
       "source_name": "中央社",
-      "source_url": "https://www.cna.com.tw/news/afe/202512310265.aspx",
+      "source_url": "https://www.cna.com.tw/news/acn/202612310313.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "新聞",
+      "text": "新台幣2026年封關收在33.088元、貶值3.8分,改寫23年來最弱封關價,全年重貶1.65元(貶幅4.99%),市場歸因於美元強勢、外資全年大舉賣超台股並匯出資金,以及聯準會重啟升息預期。",
+      "source_name": "中央社",
+      "source_url": "https://www.cna.com.tw/news/afe/202612310252.aspx",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "新聞",
+      "text": "台股2026年封關日(12/31)下跌240.64點收38,835.27點、失守39,000點,但全年大漲9,871.67點(漲幅34.08%),創歷史最大年度漲點紀錄、連續第4年收紅;惟第四季自10月6日高點49,968點以來已回落逾萬點(跌逾22%),顯示波動明顯放大。",
+      "source_name": "中央社",
+      "source_url": "https://www.cna.com.tw/news/afe/202612310136.aspx",
       "date": "2026-12-31"
     },
     {
       "category": "企業",
-      "text": "TSMC美股ADR 12/29收342.59美元,較9月底456.19美元下跌逾24%,為2002年Q3以來最差單季表現;儘管11月營收年增63.5%、Q4營運展望52.3至54.3億美元均優於市場預期,股價仍受出口管制政策不確定性與評價過高壓力拖累,摩根士丹利維持優於大盤評等、目標價3,088元新台幣,下次法說會訂於1月14日。",
-      "source_name": "BigGo Finance(綜合報導)",
-      "source_url": "https://finance.biggo.com/news/3d689c7b-e320-4d4f-9dfa-8d26dbc0427f",
-      "date": "2026-12-29"
+      "text": "台積電美股ADR第四季以來(較9月底456.19美元)重挫逾23%,創2002年以來最差單季表現,但公司第三季稅後純益創紀錄達新台幣763.06億元(年增68.7%);法人預期台積電2027年資本支出可能上看800至850億美元以因應先進製程與CoWoS封裝產能擴張,惟公司尚未證實此數字。",
+      "source_name": "24/7 Wall St.",
+      "source_url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "政策",
+      "text": "台灣央行12月17日將重貼現率調升12.5個基點至2.125%,為近3年來首次升息;展望2027年法人看法分歧 — 凱投宏觀(Capital Economics)預期全年將維持2.125%不動,富邦金控等機構則預估最快首季可能再升一碼,政策利率路徑將牽動資金成本與台股評價,是開紅盤後的中期變數。",
+      "source_name": "Investing.com(Reuters)",
+      "source_url": "https://www.investing.com/news/economy-news/taiwan-hikes-benchmark-interest-rate-to-curb-inflation-for-first-time-in-three-years-5092049",
+      "date": "2026-12-17"
     }
   ]
 }
